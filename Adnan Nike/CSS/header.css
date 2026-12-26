@@ -1,0 +1,274 @@
+.header {
+  width: 100%;
+  background-color: var(--bg-header);
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 100;
+}
+
+.header__menu-toggle {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.header__container {
+  max-width: 1920px;
+  height: 114px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background-color: var(--bg-header);
+}
+
+/* Левая секция */
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.header__burger {
+  cursor: default;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  color: var(--text-main);
+  user-select: none;
+}
+
+.header__burger-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+}
+
+.header__burger-icon--close {
+  display: none;
+}
+
+/* Единая навигация (на десктопе — в ряд) */
+.nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav__link {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav__link:hover {
+  opacity: 0.7;
+}
+
+/* Логотип по центру */
+.header__logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.header__logo:hover {
+  opacity: 0.8;
+}
+
+.header__logo-img {
+  width: 64px;
+  height: auto;
+  display: block;
+}
+
+/* Иконки справа */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.actions__btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  color: var(--text-main);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.actions__btn:hover {
+  opacity: 0.7;
+}
+
+.actions__icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+}
+
+/* =========================================
+   АДАПТИВНОСТЬ (от 320px до 1920px)
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .header__container {
+    height: 90px;
+    padding: 0 32px;
+  }
+
+  .header__left {
+    gap: 24px;
+  }
+
+  .nav__list {
+    gap: 20px;
+  }
+
+  .nav__link {
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .actions {
+    gap: 20px;
+  }
+}
+
+/* Превращаем тот же .header__nav в выпадающее меню (820px и меньше) */
+@media (max-width: 820px) {
+  .header__burger {
+    cursor: pointer;
+    pointer-events: auto;
+    transition: opacity 0.2s ease;
+  }
+
+  .header__burger:hover {
+    opacity: 0.7;
+  }
+
+  .header__menu-toggle:checked ~ .header__container .header__burger-icon--open {
+    display: none;
+  }
+
+  .header__menu-toggle:checked
+    ~ .header__container
+    .header__burger-icon--close {
+    display: block;
+  }
+
+  /* В закрытом состоянии БЕЗ transition — чтобы меню не мелькало при сужении экрана */
+  .header__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-header);
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 24px 32px 32px;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+  }
+
+  /* Плавная анимация срабатывает ТОЛЬКО при клике на бургер */
+  .header__menu-toggle:checked ~ .header__container .header__nav {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition:
+      transform 0.25s ease,
+      opacity 0.25s ease,
+      visibility 0.25s ease;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .nav__link {
+    font-size: 16px;
+    line-height: 16px;
+    padding: 4px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__container {
+    height: 70px;
+    padding: 0 16px;
+  }
+
+  .header__logo-img {
+    width: 50px;
+  }
+
+  .actions {
+    gap: 14px;
+  }
+
+  .actions__icon,
+  .header__burger-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .header__nav {
+    padding: 20px 16px 28px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header__container {
+    padding: 0 12px;
+  }
+
+  .header__logo-img {
+    width: 44px;
+  }
+
+  .actions {
+    gap: 10px;
+  }
+
+  .header__nav {
+    padding: 16px 12px 24px;
+  }
+}

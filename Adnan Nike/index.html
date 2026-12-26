@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adnan Nike</title>
+    <link rel="icon" href="icons/logo-icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/header.css" />
+  </head>
+  <body>
+    <header class="header">
+      <input class="header__menu-toggle" type="checkbox" id="menu-toggle" />
+      <div class="header__container">
+        <div class="header__left">
+          <label
+            class="header__burger"
+            for="menu-toggle"
+            aria-label="Открыть или закрыть меню"
+          >
+            <svg
+              class="header__burger-icon header__burger-icon--open"
+              aria-hidden="true"
+            >
+              <use href="icons/sprite.svg#menu-burger"></use>
+            </svg>
+            <svg
+              class="header__burger-icon header__burger-icon--close"
+              aria-hidden="true"
+            >
+              <use href="icons/sprite.svg#menu-cross"></use>
+            </svg>
+          </label>
+          <nav class="header__nav nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="#new-arrival" class="nav__link">NEW ARRIVAL</a>
+              </li>
+              <li class="nav__item">
+                <a href="#men" class="nav__link">MEN</a>
+              </li>
+              <li class="nav__item">
+                <a href="#women" class="nav__link">WOMEN</a>
+              </li>
+              <li class="nav__item">
+                <a href="#kids" class="nav__link">KIDS</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <a href="/" class="header__logo" aria-label="На главную Nike">
+          <img class="header__logo-img" src="icons/logo-icon.svg" alt="Nike" />
+        </a>
+        <div class="header__actions actions">
+          <button class="actions__btn" type="button" aria-label="Поиск">
+            <svg class="actions__icon" aria-hidden="true">
+              <use href="icons/sprite.svg#search"></use>
+            </svg>
+          </button>
+          <a href="#account" class="actions__btn" aria-label="Личный кабинет">
+            <svg class="actions__icon" aria-hidden="true">
+              <use href="icons/sprite.svg#account"></use>
+            </svg>
+          </a>
+          <a href="#bag" class="actions__btn" aria-label="Корзина">
+            <svg class="actions__icon" aria-hidden="true">
+              <use href="icons/sprite.svg#cart"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

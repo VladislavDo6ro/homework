@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="search" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <path
+      d="M21 21L16.7 16.7M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z"
+      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  </symbol>
+<symbol id="account" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path
+    d="M20 21C20 19.6044 20 18.9067 19.8278 18.3389C19.44 17.0605 18.4395 16.06 17.1611 15.6722C16.5933 15.5 15.8956 15.5 14.5 15.5H9.5C8.10444 15.5 7.40665 15.5 6.83886 15.6722C5.56045 16.06 4.56004 17.0605 4.17224 18.3389C4 18.9067 4 19.6044 4 21ZM16.5 7.5C16.5 9.98528 14.4853 12 12 12C9.51472 12 7.5 9.98528 7.5 7.5C7.5 5.01472 9.51472 3 12 3C14.4853 3 16.5 5.01472 16.5 7.5Z"
+    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</symbol>
+  <symbol id="cart" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <path
+      d="M2.0498 2.05H4.0498L6.7098 14.47C6.80738 14.9249 7.06048 15.3315 7.42552 15.6199C7.79056 15.9082 8.24471 16.0603 8.7098 16.05H18.4898C18.945 16.0493 19.3863 15.8933 19.7408 15.6078C20.0954 15.3224 20.3419 14.9245 20.4398 14.48L22.0898 7.05H5.1198M9.9998 21C9.9998 21.5523 9.55209 22 8.9998 22C8.44752 22 7.9998 21.5523 7.9998 21C7.9998 20.4477 8.44752 20 8.9998 20C9.55209 20 9.9998 20.4477 9.9998 21ZM20.9998 21C20.9998 21.5523 20.5521 22 19.9998 22C19.4475 22 18.9998 21.5523 18.9998 21C18.9998 20.4477 19.4475 20 19.9998 20C20.5521 20 20.9998 20.4477 20.9998 21Z"
+      stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  </symbol>
+  <symbol id="menu-burger" viewBox="0 0 24 24" fill="none">
+    <path d="M21 12H3M21 18H7M21 6H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" />
+  </symbol>
+  <symbol id="menu-cross" viewBox="0 0 24 24" fill="none">
+    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round" />
+  </symbol>
+</svg>
